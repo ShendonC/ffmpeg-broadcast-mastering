@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ffmpeg-broadcast-mastering"
+version = "1.0.0"
+description = "Deterministic FFmpeg filtergraph compiler and two-pass EBU R128 (-14 LUFS) broadcast mastering toolkit."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+  {name = "Luiz Otavio"}
+]
+keywords = ["ffmpeg", "ebur128", "loudnorm", "sidechain", "audio-mastering", "video-engineering"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Multimedia :: Sound/Audio",
+  "Topic :: Multimedia :: Video",
+]
+
+[project.scripts]
+ffmpeg-broadcast-mastering = "ffmpeg_broadcast_mastering.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["ffmpeg_broadcast_mastering*"]
